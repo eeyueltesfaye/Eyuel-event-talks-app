@@ -1,0 +1,44 @@
+[
+  {
+    "title": "The Future of JavaScript Frameworks",
+    "speakers": ["Jane Doe"],
+    "category": ["JavaScript", "Web Development", "Frontend"],
+    "duration": 60,
+    "description": "A deep dive into the latest trends and future directions of popular JavaScript frameworks."
+  },
+  {
+    "title": "Building Scalable APIs with Node.js",
+    "speakers": ["John Smith"],
+    "category": ["Node.js", "Backend", "API"],
+    "duration": 60,
+    "description": "Learn how to design and build APIs that can handle millions of requests."
+  },
+  {
+    "title": "CSS Grid and Flexbox: A Modern Approach to Layout",
+    "speakers": ["Alex Johnson", "Sam Lee"],
+    "category": ["CSS", "Frontend", "Web Design"],
+    "duration": 60,
+    "description": "Master the art of creating complex and responsive layouts with modern CSS."
+  },
+  {
+    "title": "Introduction to Machine Learning with Python",
+    "speakers": ["Maria Garcia"],
+    "category": ["Python", "Machine Learning", "Data Science"],
+    "duration": 60,
+    "description": "A beginner-friendly introduction to the world of machine learning using Python and popular libraries."
+  },
+  {
+    "title": "DevOps for Dummies: CI/CD Pipelines Explained",
+    "speakers": ["Chris Williams"],
+    "category": ["DevOps", "CI/CD", "Automation"],
+    "duration": 60,
+    "description": "An overview of DevOps principles and a practical guide to setting up your first CI/CD pipeline."
+  },
+  {
+    "title": "The Art of Debugging: Tips and Tricks",
+    "speakers": ["Patricia Brown"],
+    "category": ["Debugging", "Software Development"],
+    "duration": 60,
+    "description": "Learn effective debugging strategies to find and fix bugs faster."
+  }
+]
